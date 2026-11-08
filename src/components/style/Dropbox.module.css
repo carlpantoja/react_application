@@ -1,0 +1,14 @@
+.dropbox {
+    i {
+        cursor: pointer;
+    }
+}
+
+.dropbox_content {
+    flex-direction: column;
+    position: absolute;
+    background-color: var(--third-color);
+    padding: 1rem;
+    margin: .5rem;
+    border-radius: 15px;
+}
