@@ -19,7 +19,12 @@ function Theme() {
         localStorage.setItem("theme", JSON.stringify(theme))
     }, [theme])
 
-    return(<div style={{width: "30px"}} onClick={changeTheme}><Toggle /></div>)
+    return(
+        <div>
+            <h6>Alterar Tema</h6>
+            <div style={{width: "30px"}} onClick={changeTheme}><Toggle /></div>
+        </div>
+    )
 }
 
 export default Theme

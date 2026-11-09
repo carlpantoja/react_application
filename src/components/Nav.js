@@ -7,10 +7,7 @@ function Nav() {
         <nav className={styles.menu}>
             <Dropbox />
 
-            <div>
-                <h6>Alterar Tema</h6>
-                <Theme />
-            </div>
+            <Theme />
         </nav>
     )
 }

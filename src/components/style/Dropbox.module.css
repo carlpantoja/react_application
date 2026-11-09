@@ -1,5 +1,6 @@
 .dropbox {
     i {
+        margin: 10px;
         cursor: pointer;
     }
 }
