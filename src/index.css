@@ -37,6 +37,11 @@ footer {
   padding: 1rem;
 }
 
+a {
+  color: var(--font-color);
+  text-decoration: none;
+}
+
 #container {
   display: flex;
   flex-direction: column;
