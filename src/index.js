@@ -5,6 +5,7 @@ import './index.css';
 import App from './App';
 import Home from './Home';
 import JogoDaVelha from './projects/JogoDaVelha/JogoDaVelha';
+import Calculadora from './projects/Calculadora/Calculadora';
 import reportWebVitals from './reportWebVitals';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
@@ -15,6 +16,7 @@ root.render(
         <Route element={<App />}>
           <Route path='/' element={<Home />} />
           <Route path='/jogo-da-velha' element={<JogoDaVelha />} />
+          <Route path='/calculadora' element={<Calculadora />} />
         </Route>
       </Routes>
     </BrowserRouter>
