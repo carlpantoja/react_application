@@ -6,6 +6,8 @@ import App from './App';
 import Home from './Home';
 import JogoDaVelha from './projects/JogoDaVelha/JogoDaVelha';
 import Calculadora from './projects/Calculadora/Calculadora';
+import Cep from './projects/Cep/Cep';
+import CepInfo from './projects/Cep/CepInfo';
 import reportWebVitals from './reportWebVitals';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
@@ -17,6 +19,8 @@ root.render(
           <Route path='/' element={<Home />} />
           <Route path='/jogo-da-velha' element={<JogoDaVelha />} />
           <Route path='/calculadora' element={<Calculadora />} />
+          <Route path='/consulta-de-enderecos' element={<Cep />} />
+          <Route path='/consulta-de-enderecos/search' element={<CepInfo />} />
         </Route>
       </Routes>
     </BrowserRouter>

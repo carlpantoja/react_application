@@ -1,0 +1,50 @@
+#boxCep {
+    width: 20em;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--third-color);
+    padding: 1rem;
+    margin: 10px;
+    border-radius: 15px;
+}
+
+#boxCep label {
+    margin: 10px;
+}
+
+#boxCep input[type="text"] {
+    background-color: transparent;
+    color: var(--font-color);
+    border: none;
+    margin-left: 5px;;
+}
+
+#boxCep input[type="text"]:focus {
+    outline: none;
+}
+
+#search {
+    width: 100%;
+}
+
+#search input {
+    width: 50%;
+    margin: 10px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid;
+    color: var(--font-color);
+}
+
+#search input:focus {
+    outline: none;
+}
+
+#search button {
+    background-color: var(--first-color);
+    padding: 10px;
+    border: none;
+    border-radius: 50%;
+    color: var(--font-color);
+    cursor: pointer;
+}

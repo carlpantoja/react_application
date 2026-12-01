@@ -1,0 +1,20 @@
+import Search from "../../components/Search"
+import styles from "./Cep.module.css"
+
+function Cep() {
+    function cepFormat(e) {
+        const cep = e.target.value.replace(/\D/g, "")
+        e.target.value = cep.replace(/^(\d{5})(\d)/, "$1-$2")
+    }
+
+    return(
+        <div id="container">
+            <div id={styles.boxCep}>
+                <h1>Pesquise</h1>
+                <Search url={"/consulta-de-enderecos"} formId={styles.search} plcHold={"Digite um Cep"} onInpt={cepFormat} />
+            </div>
+        </div>
+    )
+}
+
+export default Cep
