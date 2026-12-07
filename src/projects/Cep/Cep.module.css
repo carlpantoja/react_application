@@ -8,15 +8,15 @@
     border-radius: 15px;
 }
 
-#boxCep label {
-    margin: 10px;
+#boxCep h4 {
+    margin-bottom: 20px;
 }
 
 #boxCep input[type="text"] {
     background-color: transparent;
     color: var(--font-color);
     border: none;
-    margin-left: 5px;;
+    margin-left: 10px;;
 }
 
 #boxCep input[type="text"]:focus {
