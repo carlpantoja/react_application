@@ -1,10 +1,10 @@
-import { array_url } from "./components/url"
-import { Link } from "react-router-dom"
+import { array_url } from "./components/Url/url"
+import ArrayObjects from "./components/ArrayObjects"
 
 function Home() {
     return(
         <main id="container">
-            {array_url.map(item => {return <Link key={item.id} to={item.url}>{item.title}</Link>})}
+            <ArrayObjects obj={"link"} arrayVal={array_url} />
         </main>
     )
 }
