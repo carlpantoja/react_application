@@ -1,0 +1,16 @@
+#search {
+    background-color: var(--second-color);
+    padding: 5px;
+    border-radius: 15px;
+}
+
+#search input, #search button {
+    background-color: transparent;
+    padding: 5px;
+    border: none;
+    color: var(--font-color);
+}
+
+#search input:focus {
+    outline: none;
+}
