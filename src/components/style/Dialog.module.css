@@ -1,0 +1,27 @@
+dialog {
+    width: 100%;
+    position: fixed;
+    inset: 0;
+    background-color: var(--first-color);
+    margin: auto;
+    color: var(--font-color);
+    border: none;
+    align-items: center;
+}
+
+dialog img {
+    cursor: default;
+}
+
+.close {
+    position: relative;
+    margin: 10px;
+}
+
+.btnClose {
+    padding: 5px;
+    cursor: pointer;
+    background-color: transparent;
+    border: none;
+    color: var(--font-color);
+}
