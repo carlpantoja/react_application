@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react"
+import NewGame from "./NewGame"
 import styles from "./JogoDaVelha.module.css"
 
 function JogoDaVelha() {
@@ -37,7 +38,7 @@ function JogoDaVelha() {
             if(block.every((item) => item === "X")) return setWinner("X")
         })
 
-        if(block.every((item) => item !== "")) return setWinner("D")
+        if(block.every((item) => item !== "" && !winner)) return setWinner("D")
     }
 
     const resetGame = () => {
@@ -46,7 +47,7 @@ function JogoDaVelha() {
         setWinner(null)
     }
 
-    useEffect(result, [block])
+    useEffect(result, [block, winner])
 
     return(
         <>
@@ -57,13 +58,7 @@ function JogoDaVelha() {
                     })}
                 </section>
 
-                {
-                    winner && 
-                    <section id={styles.winner}>
-                        <span>{winner === "D" ? `Deu empate!` : `${winner} venceu!`}</span>
-                        <button id={styles.newGame} onClick={resetGame}>Novo Jogo</button>
-                    </section>
-                }
+                {winner && <NewGame winner={winner} eventClick={resetGame}/>}
             </main>
         </>
     )
