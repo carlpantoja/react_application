@@ -8,6 +8,8 @@ import JogoDaVelha from './projects/JogoDaVelha/JogoDaVelha';
 import Calculadora from './projects/Calculadora/Calculadora';
 import Cep from './projects/Cep/Cep';
 import CepInfo from './projects/Cep/CepInfo';
+import Media from './projects/Media/Media';
+import MediaSearch from './projects/Media/MediaSearch';
 import reportWebVitals from './reportWebVitals';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
@@ -21,6 +23,8 @@ root.render(
           <Route path='/calculadora' element={<Calculadora />} />
           <Route path='/consulta-de-enderecos' element={<Cep />} />
           <Route path='/consulta-de-enderecos/search' element={<CepInfo />} />
+          <Route path='/filmes-series' element={<Media />} />
+          <Route path='/filmes-series/search' element={<MediaSearch />}/>
         </Route>
       </Routes>
     </BrowserRouter>
