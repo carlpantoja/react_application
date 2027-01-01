@@ -1,5 +1,6 @@
 import { useState } from "react"
-import Buttons from "../../components/Buttons"
+import ArrayObjects from "../../components/ArrayObjects"
+import Display from "./Display"
 import styles from "./Calculadora.module.css"
 
 function Calculadora() {
@@ -62,7 +63,7 @@ function Calculadora() {
     return(
         <main id="container">
             <div id={styles.boxCalc}>
-                <div id={styles.boxDisplay}><textarea id={styles.display} value={num} readOnly></textarea></div>
+                <Display value={num}/>
 
                 <section id={styles.buttons}>
                     <section id={styles.leftButton}>
@@ -73,14 +74,14 @@ function Calculadora() {
                         </div>
 
                         <div id={styles.numbers}>
-                            <Buttons clssName={styles.number} eventClick={handleNum} arrVals={numbers} />
+                            <ArrayObjects obj={"button"} clssName={styles.number} eventClick={handleNum} arrayVal={numbers} />
                             <button className={styles.number} onClick={sign}>&#177;</button>
                         </div>
                     </section>
 
                     <section id={styles.rightButton}>
                         <div id={styles.operators}>
-                            <Buttons clssName={styles.operator} eventClick={handleOperation} arrVals={operators} />
+                            <ArrayObjects obj={"button"} clssName={styles.operator} eventClick={handleOperation} arrayVal={operators} />
                         </div>
                         <button className={styles.operator} onClick={calculate}>=</button>
                     </section>
